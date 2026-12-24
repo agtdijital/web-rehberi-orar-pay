@@ -1,11 +1,11 @@
 {
-  "name": "Web Site | Orar Pay",
+  "name": "Web Site Platinium | Orar Pay",
   "short_name": "Orar Pay",
   "lang": "tr",
   "start_url": "./index.html",
   "display": "standalone",
-  "theme_color": "#1D4ED8",
-  "background_color": "#F0F5FF",
+  "theme_color": "#DC2626",
+  "background_color": "#070A12",
   "icons": [
     { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" }

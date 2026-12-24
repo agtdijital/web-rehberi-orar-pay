@@ -1,4 +1,4 @@
-# Web Site — Orar Pay Ödeme Sayfası
+# Web Site Platinium — Orar Pay Ödeme Sayfası
 
 Bu paket **Orar Pay** stüdyosu tarafından oluşturulmuştur. Üst ve alt bilgide **Orar Pay** markası ve logonuz yer alır.
 
